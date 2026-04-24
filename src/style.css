@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #fff8f0;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #ff6b35;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar span {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* PÁGINAS */
+.pagina {
+  padding: 2rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.pagina h1,
+.pagina h2 {
+  color: #ff6b35;
+  margin-bottom: 1rem;
+}
+
+.pagina > p {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  width: 170px;
+  text-align: center;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* ÍCONE — separado do texto */
+.icone {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.card h3,
+.card h4 {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.card button {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.3rem;
+}
+
+/* PREÇO */
+.preco {
+  color: #ff6b35 !important;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* MENSAGEM VERDE */
+.verde {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* STATS — Sobre */
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.stat h3 {
+  color: #ff6b35;
+  font-size: 1.8rem;
+}
+
+.stat p {
+  color: #888;
+  font-size: 0.85rem;
+}
